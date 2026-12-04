@@ -7,7 +7,7 @@ __pycache__/
 *.egg
 dist/
 build/
-
+push_*.txt
 # Virtual environment
 .venv/
 venv/
