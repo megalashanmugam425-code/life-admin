@@ -1,0 +1,242 @@
+/* ─── Global ─────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #0f172a;
+}
+
+.main .block-container {
+    padding: 1.5rem 2rem;
+    max-width: 1100px;
+}
+
+/* ─── Sidebar ─────────────────────────────────────────────────────────���───── */
+[data-testid="stSidebar"] {
+    background: #0f172a;
+    border-right: 1px solid #1e293b;
+}
+
+[data-testid="stSidebar"] * {
+    color: #e2e8f0 !important;
+}
+
+[data-testid="stSidebar"] .stRadio label {
+    padding: 0.4rem 0.75rem;
+    border-radius: 8px;
+    transition: background 0.15s;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+[data-testid="stSidebar"] .stRadio label:hover {
+    background: #1e293b;
+}
+
+/* ─── Metric cards ────────────────────────────────────────────────────────── */
+.metric-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    text-align: center;
+}
+
+.metric-card .metric-value {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.metric-card .metric-label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* ─── Task cards ──────────────────────────────────────────────────────────── */
+.task-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #3b82f6;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    transition: box-shadow 0.15s;
+}
+
+.task-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.task-card.priority-high   { border-left-color: #ef4444; }
+.task-card.priority-medium { border-left-color: #f59e0b; }
+.task-card.priority-low    { border-left-color: #22c55e; }
+.task-card.status-completed {
+    opacity: 0.6;
+    border-left-color: #22c55e;
+}
+.task-card.status-overdue {
+    border-left-color: #ef4444;
+    background: #fff5f5;
+}
+
+.task-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.task-meta {
+    font-size: 0.78rem;
+    color: #64748b;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* ─── Schedule timeline ───────────────────────────────────────────────────── */
+.schedule-block {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 5px solid #3b82f6;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.6rem;
+}
+
+.schedule-block.priority-high   {
+    background: #fef2f2;
+    border-left-color: #ef4444;
+    border-color: #fecaca;
+}
+.schedule-block.priority-medium {
+    background: #fffbeb;
+    border-left-color: #f59e0b;
+    border-color: #fde68a;
+}
+.schedule-block.priority-low {
+    background: #f0fdf4;
+    border-left-color: #22c55e;
+    border-color: #bbf7d0;
+}
+
+.schedule-time {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #475569;
+    font-variant-numeric: tabular-nums;
+}
+
+.schedule-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin: 0.15rem 0;
+}
+
+/* ─── Badges ──────────────────────────────────────────────────────────────── */
+.badge {
+    display: inline-block;
+    padding: 0.2em 0.65em;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.badge-high    { background: #fef2f2; color: #dc2626; }
+.badge-medium  { background: #fffbeb; color: #d97706; }
+.badge-low     { background: #f0fdf4; color: #16a34a; }
+.badge-pending   { background: #eff6ff; color: #2563eb; }
+.badge-completed { background: #f0fdf4; color: #16a34a; }
+.badge-overdue   { background: #fef2f2; color: #dc2626; }
+
+/* ─── Section headers ─────────────────────────────────────────────────────── */
+.section-header {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #f1f5f9;
+    margin-bottom: 1rem;
+}
+
+/* ─── AI explanation box ──────────────────────────────────────────────────── */
+.explanation-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #6366f1;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.explanation-box .label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #6366f1;
+    margin-bottom: 0.4rem;
+}
+
+/* ─── Progress bar ────────────────────────────────────────────────────────── */
+.progress-wrapper {
+    background: #f1f5f9;
+    border-radius: 999px;
+    height: 10px;
+    overflow: hidden;
+    margin: 0.5rem 0;
+}
+.progress-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #6366f1, #8b5cf6);
+    transition: width 0.4s ease;
+}
+
+/* ─── Empty state ─────────────────────────────────────────────────────────── */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #94a3b8;
+}
+.empty-state .empty-icon {
+    font-size: 3rem;
+    margin-bottom: 0.75rem;
+}
+.empty-state .empty-text {
+    font-size: 1rem;
+    font-weight: 500;
+}
+.empty-state .empty-hint {
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}
+
+/* ─── Buttons ─────────────────────────────────────────────────────────────── */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.875rem;
+    padding: 0.5rem 1.25rem;
+    transition: all 0.15s;
+}
+
+.stButton > button[kind="primary"] {
+    background: #6366f1;
+    border-color: #6366f1;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: #4f46e5;
+    border-color: #4f46e5;
+}
