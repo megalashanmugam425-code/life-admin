@@ -2,8 +2,9 @@
 gatherUsageStats = false
 
 [server]
-port = 8501
-headless = false
+headless = true
+address = "0.0.0.0"
+maxUploadSize = 5
 
 [theme]
 base = "light"

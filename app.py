@@ -25,6 +25,12 @@ if os.path.exists(css_path):
 from db.database import init_db
 init_db()
 
+# ── Apply the microphone-recorder bundle patches (cloud-safe, idempotent) ──
+# Keeps voice input working with mono/16 kHz/30 s payloads on fresh
+# installations such as Streamlit Cloud. Silently no-ops if already patched.
+from utils.patch_recorder import patch_recorder
+patch_recorder()
+
 # ── Import pages ─────────────────────────────────────────────────────────────
 from pages.dashboard      import render as dashboard_page
 from pages.ai_planner     import render as planner_page
